@@ -30,3 +30,14 @@ Custom Yocto Linux distribution built for the **NVIDIA Jetson Orin Nano (NVMe)**
 
 - Build custom layer and image: `bitbake -c cleansstate satavahana-branding && bitbake demo-image-weston`
 - On target after boot: `systemctl status xserver-nodm --no-pager` and `neofetch`
+
+## Screenshots & Hardware Setup
+
+### XFCE Desktop & On-Screen Keyboard
+![Satavahana OS XFCE Desktop with matchbox-keyboard](images/test01.jpeg)
+
+### Jetson Orin Nano Boot / Neofetch Verification
+![Jetson Orin Nano running Satavahana OS](images/test02.jpeg)
+
+### Terminal Branding Output
+![Satavahana OS terminal output](images/test03.png)
