@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=On-Screen Keyboard
+Exec=matchbox-keyboard
+OnlyShowIn=XFCE;
+StartupNotify=false
+Terminal=false
+Hidden=false

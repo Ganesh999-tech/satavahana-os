@@ -1,0 +1,10 @@
+build/
+tmp/
+sstate-cache/
+downloads/
+*.wic*
+*.tegraflash*
+*.tar.gz
+*.log
+*~
+.DS_Store
